@@ -8,7 +8,7 @@
 import Foundation
 import SwiftUI
 import ModelsR4
-import FHIRFoundation
+import FHIRSupport
 
 public protocol DisplayableResource: Resource {
 	var icon: Image? { get }
@@ -382,27 +382,6 @@ extension ObservationComponent.ValueX {
 			return nil
 		}
 	}
-}
-
-extension Quantity {
-	
-	public var displayString: String? {
-		guard let displayValue = self.displayValue else { return nil }
-		
-		return "\(self.comparator?.value?.rawValue ?? "") \(displayValue) \(self.unit?.value?.string ?? "")"
-	}
-	
-	public var displayValue: String? {
-		if let value = self.value?.value?.decimal {
-			let d = Double(truncating:value as NSNumber)
-			let formatter = NumberFormatter()
-			formatter.numberStyle = .decimal
-			formatter.maximumFractionDigits = d.isLess(than: 1) ? 2 : 1
-			return formatter.string(from: NSNumber(value: d))
-		}
-		return nil
-	}
-	
 }
 
 extension CodeableConcept {

@@ -8,7 +8,7 @@
 import SwiftUI
 import ModelsR4
 import SMARTHealthCard
-import FHIRFoundation
+import FHIRSupport
 
 struct VerificationContent: View {
 	@Environment(TrustManager.self) private var trustManager

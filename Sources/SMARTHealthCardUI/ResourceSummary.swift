@@ -7,7 +7,7 @@
 
 import SwiftUI
 import ModelsR4
-import FHIRFoundation
+import FHIRSupport
 import OSLog
 
 public struct ResourceSummary: View {

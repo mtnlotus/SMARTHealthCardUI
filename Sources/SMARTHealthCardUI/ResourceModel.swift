@@ -8,7 +8,7 @@
 import SwiftUI
 import protocol ModelsR4.Resource
 import enum ModelsR4.ResourceType
-import FHIRFoundation
+import FHIRSupport
 
 @Observable
 public class ResourceModel: Identifiable {

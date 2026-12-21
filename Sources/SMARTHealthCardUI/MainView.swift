@@ -8,7 +8,7 @@
 import SwiftUI
 import ModelsR4
 import SMARTHealthCard
-import FHIRFoundation
+import FHIRSupport
 
 public struct MainView: View {
 	

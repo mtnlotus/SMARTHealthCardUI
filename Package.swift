@@ -21,7 +21,7 @@ let package = Package(
 		.package(url: "https://github.com/apple/FHIRModels.git", from: "0.9.4"),
 //		.package(url: "https://github.com/mtnlotus/SMARTHealthCard.git", branch: "main"),
 		.package(name: "SMARTHealthCard", path: "../../SMARTHealthCard"),
-		.package(name: "FHIRFoundation", path: "../FHIRFoundation"),
+		.package(name: "FHIRSupport", path: "../FHIRSupport"),
 		.package(url: "https://github.com/twostraws/CodeScanner.git", "2.5.2"..<"3.0.0"),
 	],
     targets: [
@@ -32,7 +32,7 @@ let package = Package(
 			dependencies: [
 				.product(name: "ModelsR4", package: "FHIRModels"),
 				.product(name: "SMARTHealthCard", package: "SMARTHealthCard"),
-				.product(name: "FHIRFoundation", package: "FHIRFoundation"),
+				.product(name: "FHIRSupport", package: "FHIRSupport"),
 				.product(name: "CodeScanner", package: "CodeScanner"),
 			]
 		),
