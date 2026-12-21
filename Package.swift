@@ -6,8 +6,8 @@ import PackageDescription
 let package = Package(
     name: "SMARTHealthCardUI",
 	platforms: [
-        .iOS(.v18),
-        .macOS(.v15),
+        .iOS(.v26),
+        .macOS(.v26),
         .watchOS(.v11),
 	],
     products: [
@@ -18,9 +18,9 @@ let package = Package(
         ),
     ],
 	dependencies: [
-		.package(url: "https://github.com/apple/FHIRModels.git", "0.7.0"..<"1.0.0"),
+		.package(url: "https://github.com/apple/FHIRModels.git", from: "0.9.4"),
 //		.package(url: "https://github.com/mtnlotus/SMARTHealthCard.git", branch: "main"),
-		.package(name: "SMARTHealthCard", path: "../SMARTHealthCard"),
+		.package(name: "SMARTHealthCard", path: "../../SMARTHealthCard"),
 		.package(name: "FHIRFoundation", path: "../FHIRFoundation"),
 		.package(url: "https://github.com/twostraws/CodeScanner.git", "2.5.2"..<"3.0.0"),
 	],

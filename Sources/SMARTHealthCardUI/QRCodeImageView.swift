@@ -17,10 +17,10 @@ struct QRCodeImageView: View {
 	}
 	
 	var body: some View {
-		if let uiImage = healthCardModel.qrCodeImage {
+		if let cgImage = healthCardModel.qrCodeImage {
 			HStack {
 				Spacer()
-				Image(uiImage: uiImage)
+				Image(decorative: cgImage, scale: 1)
 					.interpolation(.none)
 					.resizable()
 					.scaledToFit()
